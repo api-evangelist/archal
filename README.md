@@ -72,23 +72,14 @@ Archal is a Y Combinator (S26) company building QA and an improvement loop for A
 
 Everything profiled for Archal is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/archal/](https://apis.io/providers/archal/)** — or go straight to one of the APIs or properties below.
 
-### APIs (5)
+### APIs (2)
 
-- [Archal Auth API](https://apis.io/apis/archal/archal-auth-api/) — CLI and device authentication.
-- [Archal Catalog API](https://apis.io/apis/archal/archal-catalog-api/) — Clone and scenario discovery.
-- [Archal Results API](https://apis.io/apis/archal/archal-results-api/) — Run, trace, and test-result reporting.
-- [Archal Runtime API](https://apis.io/apis/archal/archal-runtime-api/) — Direct calls into a running clone.
 - [Archal Sessions API](https://apis.io/apis/archal/archal-sessions-api/) — Hosted clone session lifecycle.
+- [Archal Environments API](https://apis.io/apis/archal/archal-environments-api/) — The Environments API from Archal — 3 operation(s) for environments.
 
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
-
-#### Arazzo workflows (1)
-
-Multi-step workflows that chain operations into a business task.
-
-- [Create an Archal clone session, drive it, and read the trace](https://apis.io/arazzos/archal/archal-create-and-evaluate/)
 
 #### MCP servers (1)
 
@@ -118,6 +109,12 @@ OpenAPI overlays, including conversational phrasing for each operation.
 
 - [Archal Openapi Overlay](https://apis.io/overlays/archal/archal-openapi-overlay/)
 
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Archal API Rules](https://apis.io/rules/archal/archal-rules/)
+
 #### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
@@ -133,22 +130,24 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Documentation](https://docs.archal.ai)
 - [Getting started](https://docs.archal.ai/quickstart)
 - [API reference](https://docs.archal.ai/api-reference)
+- [Pricing](https://docs.archal.ai/pricing-usage)
+- [Sign up](https://archal.ai/sign-up?source=landing&cta=nav-api-key)
 - [GitHub](https://github.com/Archal-Labs)
 
 ## API Evangelist rating
 
-**Kin Score 33.7** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 33.5** — thin · rubric 0.25.0 · scored 2026-10-23
 
 | Facet | Score |
 |---|---|
 | Discoverability | 71.7 |
-| Contract quality | 46.0 |
+| Contract quality | 45.3 |
 | Contract governance | 4.5 |
 | Operational transparency | 2.6 |
 | Developer ergonomics | 73.2 |
 | Access clarity | 0.0 |
 
-**Agent readiness 28.8** — agent-ready
+**Agent readiness 35.2** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -160,7 +159,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Idempotency | verified |
 | Error Semantics | derived (partial credit) |
 | OpenAPI Examples | — |
-| Rate Limit Signal | — |
+| Rate Limit Signal | verified |
 | Event Surface Described | — |
 | Agent Skills | derived (partial credit) |
 | Well Known Catalog | — |
@@ -171,6 +170,8 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
 
 **Regulatory alignment 16.7** — Horizontal (data, software, accessibility, platform)
 
