@@ -81,6 +81,12 @@ Everything profiled for Archal is published on APIs.io rather than in this repos
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
+#### Arazzo workflows (1)
+
+Multi-step workflows that chain operations into a business task.
+
+- [Create an Archal clone session, drive it, and read the trace](https://apis.io/arazzos/archal/archal-create-and-evaluate/)
+
 #### MCP servers (1)
 
 Model Context Protocol servers that expose the API to agents.
@@ -136,18 +142,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 33.5** — thin · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 36.5** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 71.7 |
-| Contract quality | 45.3 |
-| Contract governance | 4.5 |
-| Operational transparency | 2.6 |
+| Contract quality | 52.8 |
+| Contract governance | 18.2 |
+| Operational transparency | 4.8 |
 | Developer ergonomics | 73.2 |
 | Access clarity | 0.0 |
 
-**Agent readiness 35.2** — agent-ready
+**Agent readiness 35.0** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -172,8 +178,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | na |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 16.7** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 10.8** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/archal/](https://apis.io/providers/archal/).
 
